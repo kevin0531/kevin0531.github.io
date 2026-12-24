@@ -11,74 +11,8 @@ const GOOGLE_FORM_FIELDS = {
   message: 'entry.1422446131',
 };
 
-const filterButtons = document.querySelectorAll('.filter-btn');
-const platformItems = document.querySelectorAll('.platform-item');
-const platformsSection = document.getElementById('platforms');
-const toolsSection = document.getElementById('tools');
-const labSection = document.getElementById('lab');
-const filterStatus = document.getElementById('filter-status');
-
-const CATEGORY_LABELS = {
-  all: '全部',
-  party: '聚會互動',
-  utility: '本機影像',
-  tools: '輔助小工具',
-  lab: '實驗記錄',
-};
-
-let activeFilter = 'all';
-
-function applyFilter(category) {
-  activeFilter = category;
-  let visibleCount = 0;
-
-  const showPlatforms = category === 'all' || category === 'party' || category === 'utility';
-  const showTools = category === 'all' || category === 'tools';
-  const showLab = category === 'all' || category === 'lab';
-
-  if (platformsSection) platformsSection.hidden = !showPlatforms;
-  if (toolsSection) toolsSection.hidden = !showTools;
-  if (labSection) labSection.hidden = !showLab;
-
-  platformItems.forEach((item) => {
-    const matches = showPlatforms && (category === 'all' || item.dataset.category === category);
-    item.hidden = !matches;
-    if (matches) visibleCount += 1;
-  });
-
-  if (showTools) visibleCount += document.querySelectorAll('#tools .tool-item').length;
-  if (showLab) visibleCount += document.querySelectorAll('#lab .lab-card').length;
-
-  filterButtons.forEach((btn) => {
-    const active = btn.dataset.filter === category;
-    btn.classList.toggle('is-active', active);
-    btn.setAttribute('aria-pressed', String(active));
-  });
-
-  if (filterStatus) {
-    const label = CATEGORY_LABELS[category] ?? '全部';
-    filterStatus.textContent = `目前顯示「${label}」分類，共 ${visibleCount} 個作品。`;
-  }
-}
-
-filterButtons.forEach((btn) => {
-  btn.addEventListener('click', () => {
-    applyFilter(btn.dataset.filter || 'all');
-  });
-});
-
-// Highlight current section link in header navigation & unhide target if filtered out
+// Highlight current section link in header navigation
 const navLinks = document.querySelectorAll('.nav-list a[href^="#"]');
-navLinks.forEach((link) => {
-  link.addEventListener('click', () => {
-    const targetId = link.getAttribute('href');
-    const targetEl = targetId ? document.querySelector(targetId) : null;
-    if (targetEl && targetEl.hidden && activeFilter !== 'all') {
-      applyFilter('all');
-    }
-  });
-});
-
 const observedSections = Array.from(navLinks)
   .map((link) => document.querySelector(link.getAttribute('href')))
   .filter(Boolean);

@@ -41,16 +41,12 @@
     <section class="hero">
       <div class="container hero-inner">
         <h1 id="main-content" tabindex="-1">把生活靈感，做成<span class="nowrap">打開就能玩</span>、<span class="nowrap">隨手就能用</span>的小工具</h1>
-        <div class="portfolio-filter-wrap">
-          <div class="filter-bar" role="group" aria-label="篩選全部作品分類">
-            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">全部（7）</button>
-            <button type="button" class="filter-btn" data-filter="party" aria-pressed="false">聚會互動（2）</button>
-            <button type="button" class="filter-btn" data-filter="utility" aria-pressed="false">本機影像（2）</button>
-            <button type="button" class="filter-btn" data-filter="tools" aria-pressed="false">輔助小工具（2）</button>
-            <button type="button" class="filter-btn" data-filter="lab" aria-pressed="false">實驗記錄（1）</button>
-          </div>
-          <p id="filter-status" class="visually-hidden" aria-live="polite" aria-atomic="true"></p>
-        </div>
+        <ul role="list" class="count-strip" aria-label="作品數量一覽">
+          <li class="count-total">共 <strong>7</strong> 件作品</li>
+          <li><a href="#platforms" class="count-link">線上小平台 <span>4</span></a></li>
+          <li><a href="#tools" class="count-link">輔助小工具 <span>2</span></a></li>
+          <li><a href="#lab" class="count-link">實驗記錄 <span>1</span></a></li>
+        </ul>
       </div>
     </section>
 
@@ -58,7 +54,10 @@
       <div class="container">
         <div class="section-head">
           <div class="section-head-copy">
-            <h2 id="platforms-heading">線上小平台</h2>
+            <div class="section-title-row">
+              <h2 id="platforms-heading">線上小平台</h2>
+              <span class="section-count" aria-label="共 4 件">4</span>
+            </div>
             <p class="section-desc">支援電腦與手機瀏覽器直接開啟，點進去就能體驗或邀請親友同樂。</p>
           </div>
         </div>
@@ -278,7 +277,10 @@
       <div class="container">
         <div class="section-head">
           <div class="section-head-copy">
-            <h2 id="tools-heading">輔助小工具</h2>
+            <div class="section-title-row">
+              <h2 id="tools-heading">輔助小工具</h2>
+              <span class="section-count" aria-label="共 2 件">2</span>
+            </div>
             <p class="section-desc">為 Apple Watch 與 iPhone 日常聽覺與字幕需求打造的個人隨身工具，因涉及個人 Apple 帳號編譯簽署，目前僅展示畫面與說明、不公開原始碼。</p>
           </div>
         </div>
@@ -374,7 +376,10 @@
       <div class="container">
         <div class="section-head">
           <div class="section-head-copy">
-            <h2 id="lab-heading">實驗記錄（暫不開放）</h2>
+            <div class="section-title-row">
+              <h2 id="lab-heading">實驗記錄（暫不開放）</h2>
+              <span class="section-count" aria-label="共 1 件">1</span>
+            </div>
             <p class="section-desc">記錄還在摸索與調校階段的點子，待體驗達到理想水準後再評估開放。</p>
           </div>
         </div>
