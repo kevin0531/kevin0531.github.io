@@ -11,6 +11,8 @@ const GOOGLE_FORM_FIELDS = {
   message: 'entry.1422446131',
 };
 
+const SUBMIT_COOLDOWN_MS = 5000;
+
 // Highlight current section link in header navigation
 const navLinks = document.querySelectorAll('.nav-list a[href^="#"]');
 const observedSections = Array.from(navLinks)
@@ -42,6 +44,8 @@ const ideaName = document.getElementById('idea-name');
 const ideaReply = document.getElementById('idea-reply');
 const ideaMessage = document.getElementById('idea-message');
 
+let lastSubmitTime = 0;
+
 function setFormStatus(text, stateClass = '') {
   if (!ideaStatus) return;
   ideaStatus.textContent = text;
@@ -51,6 +55,12 @@ function setFormStatus(text, stateClass = '') {
 if (ideaForm) {
   ideaForm.addEventListener('submit', async (event) => {
     event.preventDefault();
+
+    const now = Date.now();
+    if (now - lastSubmitTime < SUBMIT_COOLDOWN_MS) {
+      setFormStatus('剛剛已送出過囉，請稍候幾秒再送下一則。', 'is-error');
+      return;
+    }
 
     const messageValue = ideaMessage ? ideaMessage.value.trim() : '';
     if (!messageValue) {
@@ -65,9 +75,9 @@ if (ideaForm) {
     }
 
     const payload = new URLSearchParams();
-    payload.append(GOOGLE_FORM_FIELDS.name, ideaName ? ideaName.value.trim() : '');
-    payload.append(GOOGLE_FORM_FIELDS.reply, ideaReply ? ideaReply.value.trim() : '');
-    payload.append(GOOGLE_FORM_FIELDS.message, messageValue);
+    payload.append(GOOGLE_FORM_FIELDS.name, (ideaName ? ideaName.value.trim() : '').slice(0, 50));
+    payload.append(GOOGLE_FORM_FIELDS.reply, (ideaReply ? ideaReply.value.trim() : '').slice(0, 120));
+    payload.append(GOOGLE_FORM_FIELDS.message, messageValue.slice(0, 2000));
 
     if (ideaSubmit) ideaSubmit.disabled = true;
     setFormStatus('正在送出你的好主意…');
@@ -82,10 +92,11 @@ if (ideaForm) {
         body: payload.toString(),
       });
 
+      lastSubmitTime = Date.now();
       ideaForm.reset();
       setFormStatus('已送出你的好主意，謝謝分享！', 'is-success');
     } catch {
-      setFormStatus('網路連線不穩定，請稍後再試，或點左側連結直接開啟 Google 表單填寫。', 'is-error');
+      setFormStatus('網路連線不穩定，請稍後再試，或點一旁的連結直接開啟 Google 表單填寫。', 'is-error');
     } finally {
       if (ideaSubmit) ideaSubmit.disabled = false;
     }

@@ -355,10 +355,6 @@ a {
   scroll-margin-block-start: 4.75rem;
 }
 
-.section[hidden] {
-  display: none;
-}
-
 .section-platforms {
   padding-block-start: clamp(0.85rem, 1.8vw, 1.35rem);
 }
@@ -430,10 +426,6 @@ a {
 .platform-item {
   display: grid;
   container: card / inline-size;
-}
-
-.platform-item[hidden] {
-  display: none;
 }
 
 .platform-card {
