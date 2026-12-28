@@ -4,16 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>小凱的 Vibe Coding 作品集｜線上小平台與輔助小工具</title>
-  <meta name="description" content="小凱透過 AI 協作打造的個人 Vibe Coding 作品集：包含免安裝即玩的線上互動遊戲、台灣手語即時翻譯發聲平台、100% 本機運行的影像工具，以及 Apple Watch 輔助小工具。">
+  <meta name="description" content="小凱透過 AI 協作打造的個人 Vibe Coding 作品集：包含免安裝即玩的線上互動遊戲、100% 本機運行的影像工具、無障礙手語輔助字幕工具，以及 Apple Watch 輔助小工具。">
   <meta property="og:type" content="website">
-  <meta property="og:locale" content="zh_TW">
   <meta property="og:title" content="小凱的 Vibe Coding 作品集">
-  <meta property="og:description" content="把生活靈感做成打開就能玩、隨手就能用的線上小平台與 Apple Watch 輔助小工具。">
+  <meta property="og:description" content="把生活靈感，做成打開就能玩、隨手就能用的線上小平台與 Apple Watch 輔助小工具。">
   <meta property="og:url" content="https://kevin0531.github.io/">
-  <meta property="og:image" content="https://kevin0531.github.io/assets/bible-study-fun.png">
-  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#F7FAFC">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230284C7'/%3E%3Ctext x='50%25' y='53%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-size='34' font-weight='800'%3EK%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -34,7 +30,7 @@
         <ul role="list" class="nav-list">
           <li><a href="#platforms">線上小平台</a></li>
           <li><a href="#tools">輔助小工具</a></li>
-          <li><a href="#lab">實驗記錄</a></li>
+          <li><a href="#contact" class="nav-contact">寫信給我</a></li>
         </ul>
       </nav>
     </div>
@@ -42,16 +38,13 @@
 
   <main>
     <section class="hero">
-      <div class="container">
-        <div class="hero-card">
-          <h1 id="main-content" tabindex="-1"><span class="nowrap">把生活靈感</span><span class="nowrap">做成打開就能玩、</span><span class="nowrap">隨手就能用的小工具</span></h1>
-          <ul role="list" class="count-strip" aria-label="作品數量一覽">
-            <li class="count-total">共 <strong>8</strong> 件作品</li>
-            <li><a href="#platforms" class="count-link">線上小平台 <span>5</span></a></li>
-            <li><a href="#tools" class="count-link">輔助小工具 <span>2</span></a></li>
-            <li><a href="#lab" class="count-link">實驗記錄 <span>1</span></a></li>
-          </ul>
-        </div>
+      <div class="container hero-inner">
+        <h1 id="main-content" tabindex="-1">把生活靈感，做成<span class="nowrap">打開就能玩</span>、<span class="nowrap">隨手就能用</span>的小工具</h1>
+        <ul role="list" class="count-strip" aria-label="作品數量一覽">
+          <li class="count-total">共 <strong>7</strong> 件作品</li>
+          <li><a href="#platforms" class="count-link">線上小平台 <span>5</span></a></li>
+          <li><a href="#tools" class="count-link">輔助小工具 <span>2</span></a></li>
+        </ul>
       </div>
     </section>
 
@@ -63,12 +56,12 @@
               <h2 id="platforms-heading">線上小平台</h2>
               <span class="section-count" aria-label="共 5 件">5</span>
             </div>
-            <p class="section-desc">免下載安裝，電腦與手機打開瀏覽器就能直接玩或使用。</p>
+            <p class="section-desc">支援電腦與手機瀏覽器直接開啟，點進去就能體驗或邀請親友同樂。</p>
           </div>
         </div>
 
-        <ul role="list" class="platform-grid">
-          <li class="platform-item">
+        <ul role="list" class="platform-grid" id="platform-list">
+          <li class="platform-item" data-category="party">
             <article class="platform-card">
               <a
                 href="https://kevin0531.github.io/bible-study-fun/"
@@ -109,11 +102,18 @@
                   target="_blank"
                   rel="noopener noreferrer"
                 >開始遊玩<span class="visually-hidden">聖經考查趣（開新分頁）</span></a>
+                <a
+                  href="https://github.com/kevin0531/bible-study-fun"
+                  class="text-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="查看聖經考查趣的 GitHub 原始碼（開新分頁）"
+                >GitHub 原始碼</a>
               </div>
             </article>
           </li>
 
-          <li class="platform-item">
+          <li class="platform-item" data-category="party">
             <article class="platform-card">
               <a
                 href="https://kevin0531.github.io/splash-kingdom-ar/"
@@ -137,7 +137,7 @@
                   <span class="cat-badge cat-party">聚會互動</span>
                 </div>
                 <p class="card-desc">
-                  拿起手機，客廳秒變水槍派對！支援 iOS 與 Android，零暴力、全年齡同樂的實境派對遊戲。透過鏡頭掃描上衣顏色鎖定目標，提供單人打無人機、4 人大混戰與 6 人 3v3 團隊賽。
+                  手機就是你的水槍！支援 iOS 與 Android，零血腥、全年齡皆宜的實境派對遊戲。透過鏡頭掃描上衣顏色鎖定目標，提供單人打無人機、4 人大混戰與 6 人 3v3 團隊賽。
                 </p>
                 <ul role="list" class="tag-list">
                   <li>手機 AR</li>
@@ -153,11 +153,18 @@
                   target="_blank"
                   rel="noopener noreferrer"
                 >加入戰局<span class="visually-hidden">水花王國 AR（開新分頁）</span></a>
+                <a
+                  href="https://github.com/kevin0531/splash-kingdom-ar"
+                  class="text-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="查看水花王國 AR 的 GitHub 原始碼（開新分頁）"
+                >GitHub 原始碼</a>
               </div>
             </article>
           </li>
 
-          <li class="platform-item">
+          <li class="platform-item" data-category="utility">
             <article class="platform-card">
               <a
                 href="https://kevin0531.github.io/video-highlight-cutter/"
@@ -198,11 +205,18 @@
                   target="_blank"
                   rel="noopener noreferrer"
                 >立即剪輯<span class="visually-hidden">精華短片快剪工具（開新分頁）</span></a>
+                <a
+                  href="https://github.com/kevin0531/video-highlight-cutter"
+                  class="text-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="查看精華短片快剪工具的 GitHub 原始碼（開新分頁）"
+                >GitHub 原始碼</a>
               </div>
             </article>
           </li>
 
-          <li class="platform-item">
+          <li class="platform-item" data-category="utility">
             <article class="platform-card">
               <a
                 href="https://kevin0531.github.io/photo-gps-map/"
@@ -212,7 +226,7 @@
                 aria-label="開啟足跡地圖線上平台（開新分頁）"
               >
                 <img
-                  src="./assets/photo-gps-map.jpg"
+                  src="./assets/photo-gps-map.png"
                   alt="足跡地圖介面預覽：義大利威尼斯、五漁村與羅馬景點路線標記與左側足跡清單"
                   width="1024"
                   height="640"
@@ -243,59 +257,98 @@
                   target="_blank"
                   rel="noopener noreferrer"
                 >探索地圖<span class="visually-hidden">足跡地圖（開新分頁）</span></a>
+                <a
+                  href="https://github.com/kevin0531/photo-gps-map"
+                  class="text-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="查看足跡地圖的 GitHub 原始碼（開新分頁）"
+                >GitHub 原始碼</a>
               </div>
             </article>
           </li>
 
-          <li class="platform-item">
-            <article class="platform-card">
-              <a
-                href="https://kevin0531.github.io/micro-tsl-voice/"
-                class="card-preview"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="開啟微台灣手語線上平台（開新分頁）"
-              >
-                <img
-                  src="./assets/micro-tsl-voice.png"
-                  alt="微台灣手語介面預覽：左側手語、數字與英文即時辨識鏡頭區，右側翻譯句子與語音發聲、大字展示及常用詞列"
-                  width="1024"
-                  height="640"
-                  loading="lazy"
-                  decoding="async"
+          <li class="platform-item platform-item--wide" data-category="accessibility">
+            <article class="platform-card" aria-labelledby="signcaption-title">
+              <div class="card-preview-dual">
+                <a
+                  href="https://kevin0531.github.io/SignCaptionPWA/"
+                  class="card-preview-figure"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="開啟手語放大字幕通 SignCaption 首頁介面預覽（開新分頁）"
                 >
-              </a>
+                  <figure>
+                    <img
+                      src="./assets/sign-caption-pwa.png"
+                      alt="手語放大字幕通 SignCaption 首頁介面：YouTube 連結輸入、13 國字幕語言選單與本機影片、現場鏡頭、擷取分頁三種輸入來源"
+                      width="1024"
+                      height="640"
+                      loading="lazy"
+                      decoding="async"
+                    >
+                    <figcaption>輸入來源與多語字幕設定首頁</figcaption>
+                  </figure>
+                </a>
+
+                <a
+                  href="https://kevin0531.github.io/SignCaptionPWA/"
+                  class="card-preview-figure"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="開啟手語放大字幕通 SignCaption 運作示範畫面預覽（開新分頁）"
+                >
+                  <figure>
+                    <img
+                      src="./assets/sign-caption-pwa-demo.jpg"
+                      alt="手語放大字幕通 SignCaption 運作示範畫面：左側直播與手語翻譯員框選區、右側 2.5 倍手語放大與逐字稿清單、底部即時輔助字幕"
+                      width="1024"
+                      height="642"
+                      loading="lazy"
+                      decoding="async"
+                    >
+                    <figcaption>框選手語 2.5 倍放大、逐字稿與底部即時字幕畫面</figcaption>
+                  </figure>
+                </a>
+              </div>
 
               <div class="card-body">
                 <div class="card-title-row">
-                  <h3>微台灣手語</h3>
-                  <span class="cat-badge cat-utility">無障礙溝通</span>
+                  <h3 id="signcaption-title">手語放大字幕通 SignCaption</h3>
+                  <span class="cat-badge cat-a11y">無障礙輔助</span>
                 </div>
                 <p class="card-desc">
-                  手機與電腦開鏡即用的台灣手語即時轉文字與發聲平台。瀏覽器本機 0 Token 辨識雙手骨架與臉部表情語氣，支援手語、英文與數字自動組詞、一鍵播放說話與大字展示，全程不存影音檔。
+                  專為聽障朋友與手語觀眾打造的跨平台手語放大與輔助字幕 PWA。支援 YouTube 連結、本機影片、現場鏡頭與桌機分頁擷取，可框選手語翻譯員即時放大並記憶頻道設定，搭配 13 國語言輔助字幕與雙語逐字稿。
                 </p>
+
                 <div class="notice-box notice-info">
-                  <p class="notice-title">額外說明：目前翻譯尚不穩定</p>
-                  <ul class="notice-list">
-                    <li>本作品仍屬早期實驗測試版，受光線、鏡頭角度與每個人手勢比法差異影響，即時手語辨識與組句翻譯結果<strong>尚不穩定</strong>。</li>
-                    <li>目前以功能體驗與骨架蒐集測試為主，不建議用於正式溝通場合。</li>
-                  </ul>
+                  <p class="notice-title">不穩定翻譯與品質提醒</p>
+                  <p class="notice-copy">
+                    即時語音辨識與自動翻譯受收音品質、語速、專有名詞及第三方服務狀態影響，翻譯結果可能不穩定、延遲、漏譯或出現誤譯。<strong>本工具不保證翻譯品質與完整性</strong>，重要資訊請以原語音、官方字幕或現場手語翻譯為準。
+                  </p>
                 </div>
+
                 <ul role="list" class="tag-list">
-                  <li>台灣手語 / 英數</li>
-                  <li>語音發聲</li>
-                  <li>零影音儲存</li>
-                  <li>實驗測試中</li>
+                  <li>手語框選放大</li>
+                  <li>13 國輔助字幕</li>
+                  <li>跨平台 PWA</li>
                 </ul>
               </div>
 
               <div class="card-footer">
                 <a
-                  href="https://kevin0531.github.io/micro-tsl-voice/"
+                  href="https://kevin0531.github.io/SignCaptionPWA/"
                   class="btn btn-primary btn-sm"
                   target="_blank"
                   rel="noopener noreferrer"
-                >開始翻譯<span class="visually-hidden">微台灣手語（開新分頁）</span></a>
+                >立即使用<span class="visually-hidden">手語放大字幕通 SignCaption（開新分頁）</span></a>
+                <a
+                  href="https://github.com/kevin0531/SignCaptionPWA"
+                  class="text-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="查看手語放大字幕通 SignCaption 的 GitHub 原始碼（開新分頁）"
+                >GitHub 原始碼</a>
               </div>
             </article>
           </li>
@@ -347,7 +400,7 @@
                   <ul class="notice-list">
                     <li>開發編譯時需綁定同一個 Apple 帳號，才能安裝到自己的 Apple Watch Series 8 舊手錶上，因此本專案不對外公開。</li>
                     <li>使用免費個人 Apple 開發帳號安裝 iOS／watchOS 測試版，憑證僅能試用 <strong>7 天</strong>；到期後需連回 Mac 的 Xcode <strong>重新簽署並重新部署（安裝）</strong>才能繼續使用。</li>
-                    <li>iPhone 本身已內建「聲音辨識」功能可用；若購買新款 Apple Watch Series 12 或 Apple Watch Ultra 4，手錶已能獨立運行聲音辨識，就不必額外安裝這個工具。</li>
+                    <li>iPhone 本身已內建「聲音辨識」功能可用；若購買新款 Apple Watch Series 12 或 Apple Watch Ultra 4，手錶已能獨立運行聲音辨識，其實就不需要安裝這個工具。</li>
                   </ul>
                 </div>
 
@@ -402,70 +455,15 @@
       </div>
     </section>
 
-    <section id="lab" class="section section-compact" aria-labelledby="lab-heading">
-      <div class="container">
-        <div class="section-head">
-          <div class="section-head-copy">
-            <div class="section-title-row">
-              <h2 id="lab-heading">實驗記錄（暫不開放）</h2>
-              <span class="section-count" aria-label="共 1 件">1</span>
-            </div>
-            <p class="section-desc">記錄還在摸索與調校階段的點子，待體驗達到理想水準後再評估開放。</p>
-          </div>
-        </div>
-
-        <article class="lab-card" aria-labelledby="signcaption-title">
-          <div class="lab-previews">
-            <figure class="lab-preview-item">
-              <img
-                src="./assets/sign-caption-pwa.png"
-                alt="手語放大字幕通 SignCaption 首頁介面：YouTube 連結輸入、13 國字幕語言選單與本機影片、現場鏡頭、擷取分頁三種輸入來源"
-                width="1024"
-                height="640"
-                loading="lazy"
-                decoding="async"
-              >
-              <figcaption>輸入來源與多語字幕設定首頁</figcaption>
-            </figure>
-
-            <figure class="lab-preview-item">
-              <img
-                src="./assets/sign-caption-pwa-demo.jpg"
-                alt="手語放大字幕通 SignCaption 運作示範畫面：左側直播與手語翻譯員框選區、右側 2.5 倍手語放大與逐字稿清單、底部即時輔助字幕"
-                width="1024"
-                height="642"
-                loading="lazy"
-                decoding="async"
-              >
-              <figcaption>框選手語 2.5 倍放大、逐字稿與底部即時字幕畫面</figcaption>
-            </figure>
-          </div>
-
-          <div class="lab-main">
-            <div class="lab-title-row">
-              <h3 id="signcaption-title">手語放大字幕通 SignCaption</h3>
-              <span class="status-pill status-paused">暫不開放</span>
-            </div>
-            <p class="lab-desc">
-              跨平台手語翻譯放大與輔助字幕實驗工具。目前中文輔助字幕的翻譯品質還不夠理想，有空會再深入研究調整，現階段暫不對外開放。
-            </p>
-            <div class="lab-footer">
-              <span class="paused-note">研究調整中・不對外開放</span>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="contact" class="section section-tinted" aria-labelledby="contact-heading">
+    <section id="contact" class="section" aria-labelledby="contact-heading">
       <div class="container">
         <div class="contact-card">
           <div class="contact-copy">
             <h2 id="contact-heading" class="visually-hidden">寫信給我</h2>
             <p class="contact-desc">
-              有什麼生活小痛點、聚會互動靈感，或想許願的小工具嗎？歡迎直接透過表單留言給我，送出後會直接通知我查看。
+              有什麼生活小痛點、聚會互動靈感，或想許願的輕量小工具嗎？歡迎直接透過右側表單留言給我，內容會直接送進我的私人收件表單並通知我，不會在網頁公開任何個人信箱。
             </p>
-            <p class="contact-privacy">免登入帳號，你的留言只會傳給作者本人，不會公開在頁面上。</p>
+            <p class="contact-privacy">你的留言只會寄送給作者本人，不會公開顯示在頁面上。</p>
             <p class="contact-alt">
               <a
                 href="https://docs.google.com/forms/d/e/1FAIpQLSe5E5j9mW0DPhihaKrdmXcr6aEk2EMwaduSEGDUat71N0pM_g/viewform"
@@ -480,12 +478,12 @@
             <div class="form-row">
               <div class="field">
                 <label for="idea-name">你的稱呼（選填）</label>
-                <input id="idea-name" name="name" type="text" maxlength="50" autocomplete="name" placeholder="例如：小明">
+                <input id="idea-name" name="name" type="text" autocomplete="name" placeholder="例如：小明">
               </div>
 
               <div class="field">
                 <label for="idea-reply">回覆方式（選填）</label>
-                <input id="idea-reply" name="reply_contact" type="text" maxlength="120" placeholder="想收到回信再填 Email 或社群帳號">
+                <input id="idea-reply" name="reply_contact" type="text" autocomplete="email" placeholder="想收到回信再填 Email 或稱呼">
               </div>
             </div>
 
@@ -495,12 +493,11 @@
                 id="idea-message"
                 name="message"
                 rows="4"
-                maxlength="2000"
                 required
                 aria-describedby="idea-hint"
                 placeholder="簡單聊聊你想做什麼樣的小遊戲或實用工具…"
               ></textarea>
-              <span id="idea-hint" class="field-hint">最多 2,000 字，想到什麼都可以寫。</span>
+              <span id="idea-hint" class="field-hint">不限字數，想到什麼都可以寫。</span>
             </div>
 
             <div class="hp-field" aria-hidden="true">
@@ -526,6 +523,7 @@
       </div>
 
       <div class="footer-links">
+        <a href="#contact">寫信給我</a>
         <a href="#top">回到頂部</a>
       </div>
     </div>
